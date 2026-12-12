@@ -13,22 +13,26 @@ Digimon World 3.*
 
 ## Download
 
-**[Latest stable release: v0.99](https://github.com/emrah1818/dw2-mod-studio/releases/tag/v0.99)** · [all releases](https://github.com/emrah1818/dw2-mod-studio/releases)
+**[Latest stable release: v0.99.5](https://github.com/emrah1818/dw2-mod-studio/releases/tag/v0.99.5)** · [all releases](https://github.com/emrah1818/dw2-mod-studio/releases)
 
-For DNA Digivolution, download both packages for your system. If you already have the DW2 PC port, you can update its folder with the matching package below. The port uses your own `dw2.pak` and `dw2.pak.slus`.
+To use your mods in the game, download both packages for your system. If you already have the DW2 PC port, you can update its folder with the matching package below. The port uses your own `dw2.pak` and `dw2.pak.slus`.
 
 | System | Mod Studio (viewer and editor) | Compatible PC port |
 |---|---|---|
-| Windows 10/11, 64-bit | [DW2_Mod_Studio_0.99_Windows_x64.zip](https://github.com/emrah1818/dw2-mod-studio/releases/download/v0.99/DW2_Mod_Studio_0.99_Windows_x64.zip) | [DW2_PC_Port_API2_0.99_Windows_x64.zip](https://github.com/emrah1818/dw2-mod-studio/releases/download/v0.99/DW2_PC_Port_API2_0.99_Windows_x64.zip) |
-| Linux, 64-bit (x86_64) | [DW2_Mod_Studio_0.99_Linux_x64.tar.gz](https://github.com/emrah1818/dw2-mod-studio/releases/download/v0.99/DW2_Mod_Studio_0.99_Linux_x64.tar.gz) | [DW2_PC_Port_API2_0.99_Linux_x64.tar.gz](https://github.com/emrah1818/dw2-mod-studio/releases/download/v0.99/DW2_PC_Port_API2_0.99_Linux_x64.tar.gz) |
+| Windows 10/11, 64-bit | [DW2_Mod_Studio_0.99.5_Windows_x64.zip](https://github.com/emrah1818/dw2-mod-studio/releases/download/v0.99.5/DW2_Mod_Studio_0.99.5_Windows_x64.zip) | [DW2_PC_Port_API2_0.99.5_Windows_x64.zip](https://github.com/emrah1818/dw2-mod-studio/releases/download/v0.99.5/DW2_PC_Port_API2_0.99.5_Windows_x64.zip) |
+| Linux, 64-bit (x86_64) | [DW2_Mod_Studio_0.99.5_Linux_x64.tar.gz](https://github.com/emrah1818/dw2-mod-studio/releases/download/v0.99.5/DW2_Mod_Studio_0.99.5_Linux_x64.tar.gz) | [DW2_PC_Port_API2_0.99.5_Linux_x64.tar.gz](https://github.com/emrah1818/dw2-mod-studio/releases/download/v0.99.5/DW2_PC_Port_API2_0.99.5_Linux_x64.tar.gz) |
 
-Checksums: [SHA256SUMS.txt](https://github.com/emrah1818/dw2-mod-studio/releases/download/v0.99/SHA256SUMS.txt).
+Checksums: [SHA256SUMS.txt](https://github.com/emrah1818/dw2-mod-studio/releases/download/v0.99.5/SHA256SUMS.txt).
+
+## New in v0.99.5 – Digimon Card Battle import
+
+The import page (now **DW3/DCB import**) also opens **Digimon Digital Card Battle (USA)**. Pick your own BIN/CUE or ISO with **Open Card Battle image**: all 190 card Digimon plus 20 special models, with model, textures and all eight motions, imported the same way as from DW3. Details: [release notes v0.99.5](https://github.com/emrah1818/dw2-mod-studio/releases/tag/v0.99.5).
 
 ## New in v0.99 – Custom DNA Digivolution
 
 1. Open `dw2.pak` in the Studio and go to **Digivolution → DNA Digivolution**.
 2. Choose both partners, a result Digimon and its stage (Rookie, Champion, Ultimate or Mega). Click **Save DNA rule**.
-3. Under **Changes → Export PC-port mod**, select the folder of the compatible v0.99 PC port. Restart the game and try the combination in the Digi-Lab.
+3. Under **Changes → Export PC-port mod**, select the folder of the compatible PC port. Restart the game and try the combination in the Digi-Lab.
 
 Each rule matches the exact partner pair in either order. Other pairs use the game's standard rules unless you configure them separately. The chosen stage applies to the result species while the mod is active. Custom DNA rules in v0.99 run in the included PC port. Support for PS1 image exports is still open.
 
@@ -110,22 +114,26 @@ Spieldaten sind nicht enthalten: Du brauchst deine eigenen Abbilder von Digimon 
 
 ### Download
 
-**[Aktuelles Hauptrelease: v0.99](https://github.com/emrah1818/dw2-mod-studio/releases/tag/v0.99)** · [alle Versionen](https://github.com/emrah1818/dw2-mod-studio/releases)
+**[Aktuelles Hauptrelease: v0.99.5](https://github.com/emrah1818/dw2-mod-studio/releases/tag/v0.99.5)** · [alle Versionen](https://github.com/emrah1818/dw2-mod-studio/releases)
 
-Lade für die DNA-Digitation beide Pakete für dein System herunter. Einen vorhandenen PC-Port kannst du mit dem passenden Paket aus der Tabelle aktualisieren. Der Port verwendet deine eigenen Dateien `dw2.pak` und `dw2.pak.slus`.
+Lade für deine Mods im Spiel beide Pakete für dein System herunter. Einen vorhandenen PC-Port kannst du mit dem passenden Paket aus der Tabelle aktualisieren. Der Port verwendet deine eigenen Dateien `dw2.pak` und `dw2.pak.slus`.
 
 | System | Mod Studio (Viewer und Editor) | Passender PC-Port |
 |---|---|---|
-| Windows 10/11, 64 Bit | [DW2_Mod_Studio_0.99_Windows_x64.zip](https://github.com/emrah1818/dw2-mod-studio/releases/download/v0.99/DW2_Mod_Studio_0.99_Windows_x64.zip) | [DW2_PC_Port_API2_0.99_Windows_x64.zip](https://github.com/emrah1818/dw2-mod-studio/releases/download/v0.99/DW2_PC_Port_API2_0.99_Windows_x64.zip) |
-| Linux, 64 Bit (x86_64) | [DW2_Mod_Studio_0.99_Linux_x64.tar.gz](https://github.com/emrah1818/dw2-mod-studio/releases/download/v0.99/DW2_Mod_Studio_0.99_Linux_x64.tar.gz) | [DW2_PC_Port_API2_0.99_Linux_x64.tar.gz](https://github.com/emrah1818/dw2-mod-studio/releases/download/v0.99/DW2_PC_Port_API2_0.99_Linux_x64.tar.gz) |
+| Windows 10/11, 64 Bit | [DW2_Mod_Studio_0.99.5_Windows_x64.zip](https://github.com/emrah1818/dw2-mod-studio/releases/download/v0.99.5/DW2_Mod_Studio_0.99.5_Windows_x64.zip) | [DW2_PC_Port_API2_0.99.5_Windows_x64.zip](https://github.com/emrah1818/dw2-mod-studio/releases/download/v0.99.5/DW2_PC_Port_API2_0.99.5_Windows_x64.zip) |
+| Linux, 64 Bit (x86_64) | [DW2_Mod_Studio_0.99.5_Linux_x64.tar.gz](https://github.com/emrah1818/dw2-mod-studio/releases/download/v0.99.5/DW2_Mod_Studio_0.99.5_Linux_x64.tar.gz) | [DW2_PC_Port_API2_0.99.5_Linux_x64.tar.gz](https://github.com/emrah1818/dw2-mod-studio/releases/download/v0.99.5/DW2_PC_Port_API2_0.99.5_Linux_x64.tar.gz) |
 
-Prüfsummen: [SHA256SUMS.txt](https://github.com/emrah1818/dw2-mod-studio/releases/download/v0.99/SHA256SUMS.txt).
+Prüfsummen: [SHA256SUMS.txt](https://github.com/emrah1818/dw2-mod-studio/releases/download/v0.99.5/SHA256SUMS.txt).
+
+### Neu in v0.99.5 – Import aus Digimon Card Battle
+
+Die Import-Seite (jetzt **DW3/DCB-Import**) öffnet auch **Digimon Digital Card Battle (USA)**. Mit **Card-Battle-Abbild öffnen** wählst du dein eigenes BIN/CUE oder ISO: alle 190 Karten-Digimon und 20 Sondermodelle mit Modell, Texturen und allen acht Bewegungen, importiert wie bei DW3. Details: [Release-Notes zu v0.99.5](https://github.com/emrah1818/dw2-mod-studio/releases/tag/v0.99.5).
 
 ### Neu in v0.99 – Eigene DNA-Digitation einstellen
 
 1. Öffne `dw2.pak` im Studio und gehe zu **Digitation → DNA-Digitation**.
 2. Wähle beide Partner, das Ergebnis-Digimon und seine Stufe (Rookie, Champion, Ultra oder Mega). Klicke auf **DNA-Regel speichern**.
-3. Wähle unter **Änderungen → PC-Port-Mod exportieren** den Ordner des passenden 0.99-PC-Ports. Starte das Spiel neu und probiere die Kombination im Digi-Labor aus.
+3. Wähle unter **Änderungen → PC-Port-Mod exportieren** den Ordner des passenden PC-Ports. Starte das Spiel neu und probiere die Kombination im Digi-Labor aus.
 
 Jede Regel gilt genau für das ausgewählte Paar, auch in umgekehrter Reihenfolge. Für andere Paare gilt die normale Spiellogik, solange du sie nicht separat einstellst. Die gewählte Stufe gilt bei aktivem Mod für die Art des Ergebnis-Digimon. Eigene DNA-Regeln in v0.99 laufen im mitgelieferten PC-Port. Die Unterstützung für den PS1-Image-Export ist noch offen.
 
@@ -284,7 +292,7 @@ Nicht übertragen werden DW3-Effekte, -Töne und -Kamerafahrten ([DW3_EFFEKTE_AN
 
 ### Dokumente
 
-- Neu in dieser Version: [Release-Notes zu v0.99](https://github.com/emrah1818/dw2-mod-studio/releases/tag/v0.99), [CHANGELOG.md](CHANGELOG.md)
+- Neu in dieser Version: [Release-Notes zu v0.99.5](https://github.com/emrah1818/dw2-mod-studio/releases/tag/v0.99.5), [CHANGELOG.md](CHANGELOG.md)
 - Einschränkungen: [EINSCHRAENKUNGEN_0.95.md](EINSCHRAENKUNGEN_0.95.md), technische Grenzen: [GRENZEN_ANALYSE_0.95.md](GRENZEN_ANALYSE_0.95.md)
 - Digitationslevel im Port: [DIGITATIONSLEVEL_SCHNITTSTELLE.md](DIGITATIONSLEVEL_SCHNITTSTELLE.md)
 
