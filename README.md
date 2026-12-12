@@ -13,16 +13,16 @@ Digimon World 3.*
 
 ## Download
 
-**[Latest stable release: v0.99](https://github.com/emrah1818/dw2-dw3-viewer/releases/tag/v0.99)** · [all releases](https://github.com/emrah1818/dw2-dw3-viewer/releases)
+**[Latest stable release: v0.99](https://github.com/emrah1818/dw2-mod-studio/releases/tag/v0.99)** · [all releases](https://github.com/emrah1818/dw2-mod-studio/releases)
 
 For DNA Digivolution, download both packages for your system. If you already have the DW2 PC port, you can update its folder with the matching package below. The port uses your own `dw2.pak` and `dw2.pak.slus`.
 
 | System | Mod Studio (viewer and editor) | Compatible PC port |
 |---|---|---|
-| Windows 10/11, 64-bit | [DW2_Mod_Studio_0.99_Windows_x64.zip](https://github.com/emrah1818/dw2-dw3-viewer/releases/download/v0.99/DW2_Mod_Studio_0.99_Windows_x64.zip) | [DW2_PC_Port_API2_0.99_Windows_x64.zip](https://github.com/emrah1818/dw2-dw3-viewer/releases/download/v0.99/DW2_PC_Port_API2_0.99_Windows_x64.zip) |
-| Linux, 64-bit (x86_64) | [DW2_Mod_Studio_0.99_Linux_x64.tar.gz](https://github.com/emrah1818/dw2-dw3-viewer/releases/download/v0.99/DW2_Mod_Studio_0.99_Linux_x64.tar.gz) | [DW2_PC_Port_API2_0.99_Linux_x64.tar.gz](https://github.com/emrah1818/dw2-dw3-viewer/releases/download/v0.99/DW2_PC_Port_API2_0.99_Linux_x64.tar.gz) |
+| Windows 10/11, 64-bit | [DW2_Mod_Studio_0.99_Windows_x64.zip](https://github.com/emrah1818/dw2-mod-studio/releases/download/v0.99/DW2_Mod_Studio_0.99_Windows_x64.zip) | [DW2_PC_Port_API2_0.99_Windows_x64.zip](https://github.com/emrah1818/dw2-mod-studio/releases/download/v0.99/DW2_PC_Port_API2_0.99_Windows_x64.zip) |
+| Linux, 64-bit (x86_64) | [DW2_Mod_Studio_0.99_Linux_x64.tar.gz](https://github.com/emrah1818/dw2-mod-studio/releases/download/v0.99/DW2_Mod_Studio_0.99_Linux_x64.tar.gz) | [DW2_PC_Port_API2_0.99_Linux_x64.tar.gz](https://github.com/emrah1818/dw2-mod-studio/releases/download/v0.99/DW2_PC_Port_API2_0.99_Linux_x64.tar.gz) |
 
-Checksums: [SHA256SUMS.txt](https://github.com/emrah1818/dw2-dw3-viewer/releases/download/v0.99/SHA256SUMS.txt).
+Checksums: [SHA256SUMS.txt](https://github.com/emrah1818/dw2-mod-studio/releases/download/v0.99/SHA256SUMS.txt).
 
 ## New in v0.99 – Custom DNA Digivolution
 
@@ -38,7 +38,7 @@ Each rule matches the exact partner pair in either order. Other pairs use the ga
 |---|---|
 | ![Digi-Lab preview offers Omnimon as the DNA result](docs/screenshots/dna_099_preview.jpg) | ![Omnimon at Mega, level 31, with both parents shown](docs/screenshots/dna_099_omnimon_mega.jpg) |
 
-[Release notes and downloads](https://github.com/emrah1818/dw2-dw3-viewer/releases/tag/v0.99) · [Build and test results](https://github.com/emrah1818/dw2-dw3-viewer/actions/runs/44963720206)
+[Release notes and downloads](https://github.com/emrah1818/dw2-mod-studio/releases/tag/v0.99) · [Build and test results](https://github.com/emrah1818/dw2-mod-studio/actions/runs/44963720206)
 
 ## New in 0.98.4/0.98.5
 
@@ -110,16 +110,16 @@ Spieldaten sind nicht enthalten: Du brauchst deine eigenen Abbilder von Digimon 
 
 ### Download
 
-**[Aktuelles Hauptrelease: v0.99](https://github.com/emrah1818/dw2-dw3-viewer/releases/tag/v0.99)** · [alle Versionen](https://github.com/emrah1818/dw2-dw3-viewer/releases)
+**[Aktuelles Hauptrelease: v0.99](https://github.com/emrah1818/dw2-mod-studio/releases/tag/v0.99)** · [alle Versionen](https://github.com/emrah1818/dw2-mod-studio/releases)
 
 Lade für die DNA-Digitation beide Pakete für dein System herunter. Einen vorhandenen PC-Port kannst du mit dem passenden Paket aus der Tabelle aktualisieren. Der Port verwendet deine eigenen Dateien `dw2.pak` und `dw2.pak.slus`.
 
 | System | Mod Studio (Viewer und Editor) | Passender PC-Port |
 |---|---|---|
-| Windows 10/11, 64 Bit | [DW2_Mod_Studio_0.99_Windows_x64.zip](https://github.com/emrah1818/dw2-dw3-viewer/releases/download/v0.99/DW2_Mod_Studio_0.99_Windows_x64.zip) | [DW2_PC_Port_API2_0.99_Windows_x64.zip](https://github.com/emrah1818/dw2-dw3-viewer/releases/download/v0.99/DW2_PC_Port_API2_0.99_Windows_x64.zip) |
-| Linux, 64 Bit (x86_64) | [DW2_Mod_Studio_0.99_Linux_x64.tar.gz](https://github.com/emrah1818/dw2-dw3-viewer/releases/download/v0.99/DW2_Mod_Studio_0.99_Linux_x64.tar.gz) | [DW2_PC_Port_API2_0.99_Linux_x64.tar.gz](https://github.com/emrah1818/dw2-dw3-viewer/releases/download/v0.99/DW2_PC_Port_API2_0.99_Linux_x64.tar.gz) |
+| Windows 10/11, 64 Bit | [DW2_Mod_Studio_0.99_Windows_x64.zip](https://github.com/emrah1818/dw2-mod-studio/releases/download/v0.99/DW2_Mod_Studio_0.99_Windows_x64.zip) | [DW2_PC_Port_API2_0.99_Windows_x64.zip](https://github.com/emrah1818/dw2-mod-studio/releases/download/v0.99/DW2_PC_Port_API2_0.99_Windows_x64.zip) |
+| Linux, 64 Bit (x86_64) | [DW2_Mod_Studio_0.99_Linux_x64.tar.gz](https://github.com/emrah1818/dw2-mod-studio/releases/download/v0.99/DW2_Mod_Studio_0.99_Linux_x64.tar.gz) | [DW2_PC_Port_API2_0.99_Linux_x64.tar.gz](https://github.com/emrah1818/dw2-mod-studio/releases/download/v0.99/DW2_PC_Port_API2_0.99_Linux_x64.tar.gz) |
 
-Prüfsummen: [SHA256SUMS.txt](https://github.com/emrah1818/dw2-dw3-viewer/releases/download/v0.99/SHA256SUMS.txt).
+Prüfsummen: [SHA256SUMS.txt](https://github.com/emrah1818/dw2-mod-studio/releases/download/v0.99/SHA256SUMS.txt).
 
 ### Neu in v0.99 – Eigene DNA-Digitation einstellen
 
@@ -131,7 +131,7 @@ Jede Regel gilt genau für das ausgewählte Paar, auch in umgekehrter Reihenfolg
 
 **Im Spiel getestet:** WarGreymon + MetalGarurumon → **Omnimon (Mega, Level 31)**. Das Ergebnis wurde im Linux-PC-Port inklusive Speichern und erneutem Laden geprüft.
 
-[Spielbilder zur DNA-Digitation](#new-in-v099--custom-dna-digivolution) · [Release und Downloads](https://github.com/emrah1818/dw2-dw3-viewer/releases/tag/v0.99)
+[Spielbilder zur DNA-Digitation](#new-in-v099--custom-dna-digivolution) · [Release und Downloads](https://github.com/emrah1818/dw2-mod-studio/releases/tag/v0.99)
 
 ### Neu in 0.98.4/0.98.5
 
@@ -284,7 +284,7 @@ Nicht übertragen werden DW3-Effekte, -Töne und -Kamerafahrten ([DW3_EFFEKTE_AN
 
 ### Dokumente
 
-- Neu in dieser Version: [Release-Notes zu v0.99](https://github.com/emrah1818/dw2-dw3-viewer/releases/tag/v0.99), [CHANGELOG.md](CHANGELOG.md)
+- Neu in dieser Version: [Release-Notes zu v0.99](https://github.com/emrah1818/dw2-mod-studio/releases/tag/v0.99), [CHANGELOG.md](CHANGELOG.md)
 - Einschränkungen: [EINSCHRAENKUNGEN_0.95.md](EINSCHRAENKUNGEN_0.95.md), technische Grenzen: [GRENZEN_ANALYSE_0.95.md](GRENZEN_ANALYSE_0.95.md)
 - Digitationslevel im Port: [DIGITATIONSLEVEL_SCHNITTSTELLE.md](DIGITATIONSLEVEL_SCHNITTSTELLE.md)
 
